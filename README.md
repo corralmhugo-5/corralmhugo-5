@@ -23,4 +23,5 @@
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
   <img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" alt="n8n"/>
   <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker"/>
+  <img src="https://www.google.com/search?sca_esv=4aa8f5131cdfb6cc&sxsrf=AKL5yDgC_-M_b6T6lj1UQDKDGS91YVBE_w:1796673012227&udm=2&fbs=ACAhTvxDTS-ni9snbvXAFbgMPtDHHUOrMMD94RIopvocq8JOAdx1Ro98CN1YTv2mB-WV0Aj1r4DLw3QBmXvNKUjkW1gRV9idmrTfBoxjTWbMUn8Rt47NYeETOkGGy2lAHBMWkbM4Qj_gdXX0hzkCpipiDf-7a4f3LwAIXSZfyh602ElR4c87PvMA07dWN4Yf5dbdCSZuUrBe&q=azure&sa=X&ved=2ahUKEwjC-q7FiMKYAxX99rsIHbM1DXMQtKgLegQIIxAB&biw=1745&bih=859&dpr=1.1#sv=CAMSURoyKhBlLVZtTU1ZVkpzREdnRkJNMg5WbU1NWVZKc0RHZ0ZCTToOZjN3WWtRVnVXZnM2ZU0gBCoXCgFzEhBlLVZtTU1ZVkpzREdnRkJNGAEwARgHILfqrIEDSggQAhgBIAIoAQ" alt="Azure"/>
 </p>
